@@ -8,21 +8,19 @@ import {
 
 const router = express.Router();
 
-// 🟢 Register user (POST)
+// 🟢 Register user
 router.post("/register", registerUser);
 
-// 🔵 Get a specific user by ID (GET)
+// 🔵 Get user by ID
 router.get("/:id", getUserById);
 
-// 🟠 Update user details (PUT)
+// 🟠 Update user
 router.put("/:id", updateUser);
 
-// 🔴 Delete a user (DELETE)
+// 🔴 Delete user
 router.delete("/:id", deleteUser);
-router.get("/:id", getUserById);
 
-
-// Optional: Simple GET route for testing
+// 🟢 Test route
 router.get("/", (req, res) => {
   res.send("User API is working! Use Postman to test /register, /:id, etc.");
 });
